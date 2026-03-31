@@ -13,9 +13,13 @@ import { CartProvider } from './context/CartContext';
 function App() {
   return (
     <div className="App">
-      <Header />
-      <AllRoutes />
-      <Footer />
+      <BrowserRouter>
+        <CartProvider>
+          <Header />
+          <AllRoutes />
+        </CartProvider>
+        <Footer />
+      </BrowserRouter>
     </div>
   );
 }
